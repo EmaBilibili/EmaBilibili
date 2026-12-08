@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="Core Focus Areas: Systems &amp; Native, Full-Stack &amp; Data, Defensive Security">
+  <!-- Card 1: Systems & Native -->
+  <g>
+    <rect x="0.5" y="4.5" width="383" height="119" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+    <rect x="24" y="22" width="18" height="2" rx="1" fill="#059669" />
+    <text x="50" y="27" fill="#059669" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">01 // SYSTEMS &amp; NATIVE</text>
+    <text x="24" y="61" fill="#09090B" font-family="'Space Grotesk', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.2">Rust · Tauri v2 · C# / .NET</text>
+    <text x="24" y="90" fill="#52525B" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400">Low-memory desktop tools &amp; FFmpeg pipelines</text>
+  </g>
+
+  <!-- Card 2: Full-Stack & Data -->
+  <g>
+    <rect x="408.5" y="4.5" width="383" height="119" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+    <rect x="432" y="22" width="18" height="2" rx="1" fill="#059669" />
+    <text x="458" y="27" fill="#059669" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">02 // FULL-STACK &amp; DATA</text>
+    <text x="432" y="61" fill="#09090B" font-family="'Space Grotesk', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.2">TypeScript · Next.js · Postgres</text>
+    <text x="432" y="90" fill="#52525B" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400">Multi-tenant SaaS &amp; atomic DB transactions</text>
+  </g>
+
+  <!-- Card 3: Defensive Security -->
+  <g>
+    <rect x="816.5" y="4.5" width="383" height="119" rx="12" fill="#FFFFFF" stroke="#E4E4E7" />
+    <rect x="840" y="22" width="18" height="2" rx="1" fill="#059669" />
+    <text x="866" y="27" fill="#059669" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">03 // DEFENSIVE SECURITY</text>
+    <text x="840" y="61" fill="#09090B" font-family="'Space Grotesk', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.2">Arch Linux · Log Triage · SIEM</text>
+    <text x="840" y="90" fill="#52525B" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="400">Hyprland hardening, Bash &amp; THM Blue Team</text>
+  </g>
+</svg>

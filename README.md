@@ -1,40 +1,61 @@
 <div align="center">
-  <h1 align="center">Hi 👋, I'm Emanuel Binimelis</h1>
-  <h3 align="center">I am a game programmer in Unity</h3>
+  <a href="https://www.bilibilisfactory.tech/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="Emanuel Binimelis — Software &amp; Systems Engineer · SOC / Blue Team Path" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
 </div>
+
+<br />
+
+> **Software &amp; Systems Engineer** based in Mendoza, Argentina — building low-footprint native software (**Rust**, **C#**) and production full-stack web platforms while actively advancing my hands-on transition into **defensive cybersecurity and SOC operations on Linux**. Understanding how systems are compiled, shipped, and debugged from the inside provides direct leverage for building resilient software and triaging security events.
+
 <div align="center">
-  <img src="https://i.imgur.com/sZgiIfR.png">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg" />
+    <img alt="Core Engineering Pillars: Systems &amp; Native, Full-Stack &amp; Data, Defensive Security" src="./assets/pillars-dark.svg" width="100%" />
+  </picture>
 </div>
 
+---
 
+### `01 //` Featured Systems &amp; Products
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=emabilibili&label=Profile%20views&color=0e75b6&style=flat" alt="emabilibili" /> </p>
+| Project | Focus &amp; Architecture | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **SnapStream** | Ultra-lightweight (~38 MB RAM) native desktop app for 4K video &amp; lossless audio extraction with LAN streaming (Linux / Windows). | `Rust` `Tauri v2` `Svelte 5` `yt-dlp` | [Repository](https://github.com/EmaBilibili/snapstream) · [Releases](https://github.com/EmaBilibili/snapstream/releases) |
+| **QuickCompress** | Native Rust desktop utility for 100% local media compression, trimming, and format conversion via FFmpeg pipelines. | `Rust` `Native GUI` `FFmpeg` `CI/CD` | [Repository](https://github.com/EmaBilibili/quick-compress) · [Latest Release](https://github.com/EmaBilibili/quick-compress/releases/latest) |
+| **TurneAR** | Multi-industry booking SaaS featuring atomic PostgreSQL slot locking, 30-second booking links, WhatsApp reminders, and QR signage. | `SvelteKit` `Svelte 5` `TypeScript` `Neon Postgres` `Drizzle` | [Live App](https://turnero-delta.vercel.app/) |
+| **CartaClub** | Multi-tenant SaaS for food businesses with custom-slug digital menus, WhatsApp order routing, S3 media, and realtime updates. | `TypeScript` `Next.js 16` `Neon Postgres` `Drizzle` `S3` | [Live App](https://cartaclub.vercel.app/) |
+| **My-Portfolio** | Personal engineering &amp; security portfolio built with the Monochromatic Zinc + Emerald design system and command palette navigation. | `React 19` `Tailwind CSS` `Vite` `Motion` | [Repository](https://github.com/EmaBilibili/My-Portfolio) · [Live Site](https://www.bilibilisfactory.tech/) |
+| **Omarchy Terra Islands** | Open-source floating-islands desktop environment theme and shell automation for Omarchy Linux (`Hyprland`, `Waybar`, `Walker`). | `Shell` `Hyprland` `Waybar` `Arch Linux` | [Repository](https://github.com/EmaBilibili/omarchy-terra-islands) |
 
-- 🔭 I’m currently working on [PhysicsGameTesis](https://github.com/EmaBilibili/PhysicsGameTesis)
+---
 
-- 🌱 I’m currently learning **Unity Programming C#, Clean Code, Design Patterns,**
+### `02 //` Core Stack
 
-- 👯 I have collaborated in [Insanity](https://github.com/EmaBilibili/ProyectoMUFAgit)
+| Domain | Technologies &amp; Practice |
+| :--- | :--- |
+| **Systems &amp; Native** | `Rust` · `Tauri v2` · `C# / .NET` · `Unity Engine` · `FFmpeg` · `yt-dlp` · `CI/CD Releases` |
+| **Full-Stack &amp; Data** | `TypeScript` · `React 19` · `Next.js 16` · `SvelteKit / Svelte 5` · `Tailwind CSS` · `Neon Postgres` · `Drizzle ORM` · `Supabase` · `Appwrite` · `S3 Storage` · `Vitest` |
+| **Defensive Security &amp; Linux** | `Linux (Arch / Omarchy, Hyprland, Waybar)` · `Bash / Shell Scripting` · `TCP/IP & Log Triage` · `SIEM Fundamentals` · `TryHackMe SEC1 (In Progress)` · `HTB SOC L1 (Next)` |
 
-- 💬 Ask me about **Unity C#, AI on Unity.**
+---
 
-- 📫 How to reach me **emabilibili@gmail.com**
+### `03 //` Experience &amp; Verified Evidence
 
--MY PORTFOLIO https://emabilibili.itch.io/
+- **Full Salud — RSTArgentina** · *Software Developer* (`Aug 2023 – Present`) — Building and maintaining healthcare software and IT infrastructure.
+- **TryHackMe · `THM-KRRNP9WDN7`** · *Verifiable Completion Record* — [Verify Certificate](https://tryhackme.com/certificate/THM-KRRNP9WDN7) · Actively advancing through **TryHackMe SEC1** and a self-hosted **Linux Home Lab**, with **HTB SOC L1** queued next.
+- **Universidad de Mendoza** · *Degree in Video Game Development* (`2023 – Feb 2025`) — C# / Unity systems engineering foundation and *Kenopsia* thesis project.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/emabilibili" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="emabilibili" height="30" width="40" /></a>
-<a href="www.linkedin.com/in/EmanuelBinimelis" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/emanuel-binimelis-3101a0185/" height="30" width="40" /></a>
-<a href="https://www.instagram.com/ema.binimelis/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/ema.binimelis/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/channel/UC9Psqw78rFT-H3EcjEFVDoA" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/channel/uc9psqw78rft-h3ecjefvdoa" height="30" width="40" /></a>
-<a href="https://discord.gg/emanuelbinimelis" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="emanuelbinimelis" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+### `04 //` Portfolio &amp; Contact
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=emabilibili&show_icons=true&locale=en&layout=compact" alt="emabilibili" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=emabilibili&show_icons=true&locale=en" alt="emabilibili" /></p>
-
+- **Portfolio:** [bilibilisfactory.tech](https://www.bilibilisfactory.tech/)
+- **LinkedIn:** [linkedin.com/in/emanuelbinimelis](https://www.linkedin.com/in/emanuelbinimelis)
+- **Email:** [bilibilisfactorydev@gmail.com](mailto:bilibilisfactorydev@gmail.com)
+- **Location:** Mendoza, Argentina
